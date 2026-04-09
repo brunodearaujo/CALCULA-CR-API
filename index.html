@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+
+    <title>Calculadora de CR</title>
+  </head>
+  <body>
+    <div class="topo">
+      <h1>Calculadora de CR</h1>
+      <p>
+        Para calcular seu CR adicione suas notas ou faça de forma automatizada
+        utilizando um pdf com as informações
+      </p>
+    </div>
+
+    <div class="card card-pdf">
+      <div class="upload-container">
+        <div class="drop-area" id="drop-area">
+          <p>Arraste seu histórico em PDF aqui</p>
+          <p>ou</p>
+
+          <input type="file" id="pdfInput" accept="application/pdf" hidden />
+
+          <button onclick="document.getElementById('pdfInput').click()">
+            Enviar PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <table id="tabela">
+        <thead>
+          <tr>
+            <th>Disciplina</th>
+            <th>Nota</th>
+            <th>Carga Horária</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="text" placeholder="Disciplina" /></td>
+            <td><input type="number" placeholder="Nota" /></td>
+            <td><input type="number" placeholder="Horas" /></td>
+            <td><button onclick="removerLinha(this)">X</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="text-align: center">
+        <button onclick="adicionarLinha()">Adicionar Disciplina</button>
+        <button onclick="calcular()">Calcular CR</button>
+      </div>
+    </div>
+
+    <div id="resultadoFinal"></div>
+  </body>
+</html>

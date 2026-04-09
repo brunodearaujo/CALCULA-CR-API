@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #e5e7eb;
+  color: black;
+  font-family: Arial;
+}
+
+.topo {
+  background: #3b5b86;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+.topo p {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #d1d5db;
+}
+
+.card {
+  width: 95%;
+  max-width: 1300px;
+  margin: 25px auto;
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.upload-container {
+  margin-top: 10px;
+}
+
+.drop-area {
+  width: 100%;
+  padding: 30px;
+  border: 2px dashed #94a3b8;
+  border-radius: 15px;
+  background: #f8fafc;
+  color: #1e293b;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.drop-area:hover {
+  background: #f1f5f9;
+}
+
+.drop-area.dragover {
+  background: #e2e8f0;
+  border-color: #3b5b86;
+}
+
+table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: center;
+  border: none;
+}
+
+th:not(:last-child),
+td:not(:last-child) {
+  border-right: 1px solid #475569;
+}
+
+th {
+  font-weight: bold;
+  border-bottom: 1px solid #475569;
+  color: black;
+}
+
+input {
+  width: 90%;
+  padding: 8px 5px;
+  border: none;
+  border-bottom: 2px solid #3b5b86;
+  background: transparent;
+  color: black;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-bottom: 2px solid #2563eb;
+}
+
+input::placeholder {
+  color: #64748b;
+}
+
+button {
+  margin: 10px;
+  padding: 10px;
+  background: #3b5b86;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
