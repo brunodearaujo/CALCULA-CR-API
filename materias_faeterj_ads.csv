@@ -1,0 +1,35 @@
+nome_materia,sigla,carga_horaria
+Fundamentos de Algoritmos de Computação,1FAC,80
+Introdução à Análise de Sistemas,1IAS,80
+Interface Homem-Máquina,1IHM,40
+Língua Portuguesa,1LPO,80
+Matemática Básica,1MAB,80
+Matemática para Computação,1MAC,80
+Organização de Computadores,1ORG,80
+Cálculo,2CAL,80
+Construção de Aplicações WEB,2CAW,80
+Fundamentos de Programação,2FPR,80
+Língua Estrangeira,2LES,40
+Métodos e Processos Administrativos,2MPA,40
+Engenharia de Requisitos,2REQ,80
+Fundamentos de Sistemas Operacionais,2SOP,80
+Técnicas e Paradigmas Humanos,2TPH,80
+Álgebra,3ALG,80
+Desenvolvimento de Tecnologias WEB,3DAW,80
+Estrutura de Dados,3ESD,80
+Projeto de Banco de Dados,3PBD,80
+Programação Orientada a Objetos Básica,3POB,80
+Fundamentos de Redes e Sistemas Distribuídos,3RSD,80
+Tópicos em Análise e Desenvolvimento de Sistemas,4ADS,80
+Empreendedorismo e Inovação,4EMP,40
+Estatística e Probabilidade,4EST,80
+Metodologia da Pesquisa,4MET,40
+Modelagem de Sistemas,4MOD,80
+Programação Orientada a Objetos Avançada,4POA,80
+Segurança da Informação,4SEG,80
+Utilização de Banco de Dados e SQL,4UBD,80
+Gerência e Projeto de Sistemas.,5GPS,40
+Programação de Dispositivos Móveis,5PDM,80
+Projeto de Sistemas,5PJS,80
+Programação de Scripts de Banco de Dados e SQL,5SBD,80
+Tópicos Avançados,5TAV,80

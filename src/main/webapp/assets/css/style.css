@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #e5e7eb;
+    color: #111827;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background: #3b5b86;
+    text-align: center;
+    padding: 50px 20px;
+    color: #ffffff;
+}
+
+.topo h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.topo p {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #d1d5db;
+}
+
+.card,
+.feedback,
+.resultado {
+    width: 95%;
+    max-width: 1300px;
+    margin: 25px auto;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.upload-container {
+    margin-top: 10px;
+}
+
+.drop-area {
+    width: 100%;
+    padding: 30px;
+    border: 2px dashed #94a3b8;
+    border-radius: 15px;
+    background: #f8fafc;
+    color: #1e293b;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.drop-area.dragover {
+    background: #e2e8f0;
+    border-color: #3b5b86;
+}
+
+.file-summary p {
+    margin: 6px 0;
+}
+
+.file-actions {
+    margin-top: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+th:not(:last-child),
+td:not(:last-child) {
+    border-right: 1px solid #475569;
+}
+
+th {
+    border-bottom: 1px solid #475569;
+}
+
+input {
+    width: 90%;
+    padding: 8px 5px;
+    border: none;
+    border-bottom: 2px solid #3b5b86;
+    background: transparent;
+    color: #111827;
+    outline: none;
+}
+
+button {
+    margin: 10px;
+    padding: 10px;
+    background: #3b5b86;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.actions {
+    text-align: center;
+}
+
+.feedback {
+    font-weight: 600;
+}
+
+.feedback-error {
+    border-left: 6px solid #ef4444;
+}
+
+.feedback-ok {
+    border-left: 6px solid #22c55e;
+}
+
+.resultado {
+    text-align: center;
+}
+
+.resultado p {
+    font-size: 40px;
+    margin: 0;
+    color: #1e3a8a;
+}
+
+.resultado-semestres {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
